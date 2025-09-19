@@ -1,0 +1,28 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:3001
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 746-256-376
+127.0.0.1 - - [21/Aug/2025 18:21:19] "GET / HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\harit\\PycharmProjects\\Pythonkavya\\frontend.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 746-256-376
+127.0.0.1 - - [21/Aug/2025 18:39:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:39:44] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [21/Aug/2025 18:40:03] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:40:04] "GET /static/uploads/5d846a82-1994-4cc9-a7b8-d19f474ddaeb_apple.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:08] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:08] "GET /static/uploads/85057279-503e-4d53-8b32-bf74a3fbba6f_apple.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:16] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:16] "GET /static/uploads/41c3a2e4-c99e-4910-a9e1-c6140adc75b2_img.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:59] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:41:59] "GET /static/uploads/a63e86c4-1cac-4d74-9032-a9fcf77f14b9_img.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:43:30] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:43:30] "GET /static/uploads/313aad26-225d-4a2b-8b59-019a6e1a41c2_img2.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:43:50] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 18:43:50] "GET /static/uploads/9bbcbbf9-b0d7-447a-92c0-ca5872ea03cc_img4.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 19:11:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Aug/2025 19:11:02] "GET /favicon.ico HTTP/1.1" 404 -
